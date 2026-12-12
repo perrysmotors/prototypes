@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Suzy Snooze</title>
+		<meta name="claude:search" content="Suzy Snooze is an interactive phone prototype by Giles Perry, built in Framer Classic in 2016. Drag Suzy's hat down to start or stop her Sleep Cycle, and tap the round button to open the monitor view with its pulsing ring. Orange and dark brown phone screen with an illustrated nightlight and twinkling lights.">
+		<meta name="description" content="Drag Suzy's hat to start and stop her Sleep Cycle.">
+		<meta name="author" content="Giles Perry">
+
+		<meta name="format-detection" content="telephone=no">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+		<link rel="apple-touch-icon" href="framer/images/icon-120.png">
+		<link rel="apple-touch-icon" href="framer/images/icon-76.png" sizes="76x76">
+		<link rel="apple-touch-icon" href="framer/images/icon-120.png" sizes="120x120">
+		<link rel="apple-touch-icon" href="framer/images/icon-152.png" sizes="152x152">
+		<link rel="apple-touch-icon" href="framer/images/icon-180.png" sizes="180x180">
+		<link rel="apple-touch-icon" href="framer/images/icon-192.png" sizes="192x192">
+
+		<link rel="stylesheet" type="text/css" href="framer/style.css">
+	</head>
+	<body>
+		<!-- Framer Classic runtime (framer.js) + the prototype, precompiled from app.coffee to app.js.
+		     No Framer Cloud, CoffeeScript compiler or server-side code needed: this folder is a plain static site. -->
+		<script src="framer/framer.js"></script>
+		<script>
+		// Standalone-hosting patches (Framer Cloud used to wrap the prototype in its own viewer):
+		// 1. never fetch the phone bezel image from Framer's servers (the bezel was hidden anyway);
+		// 2. on phones, scale the 750x1334 screen to fit instead of assuming an iPhone 6-sized display.
+		[window.DeviceComponent, window.Framer && Framer.DeviceView, window.Framer && Framer.DeviceComponent].forEach(function(C) {
+			if (!C || !C.prototype) { return }
+			C.prototype._deviceImageUrl = function() { return null }
+			C.prototype._shouldRenderFullScreen = function() { return false }
+		})
+		</script>
+		<script src="framer/framer.generated.js"></script>
+		<script>
+		// Sizing. Standalone page: phone screen centred with a margin on desktop, full-bleed on phones.
+		// Embedded in an iframe (e.g. Framer's Embed component): fills the frame edge to edge, and
+		// any leftover space is transparent so the host page shows through.
+		var SUZY_EMBEDDED = (function() { try { return window.self !== window.top } catch (e) { return true } })()
+		;(function() {
+			var W = 750, H = 1334
+			function fit() {
+				var full = SUZY_EMBEDDED || Utils.isMobile()
+				var pad = full ? 0 : 32
+				var scale = Math.min((window.innerWidth - pad * 2) / W, (window.innerHeight - pad * 2) / H)
+				if (!full) { scale = Math.min(scale, 1) }
+				if (scale > 0) { Framer.Device.deviceScale = scale }
+			}
+			fit()
+			window.addEventListener("resize", fit)
+			window.addEventListener("orientationchange", fit)
+		})()
+		</script>
+		<script src="framer/framer.modules.js"></script>
+		<script src="app.js"></script>
+		<script>
+		if (SUZY_EMBEDDED) {
+			Canvas.backgroundColor = "transparent"
+			if (Framer.Device.background) { Framer.Device.background.backgroundColor = "transparent" }
+			var css = document.createElement("style")
+			css.textContent = "html, body, #FramerContextRoot-Default { background: transparent !important }"
+			document.head.appendChild(css)
+		}
+		if (window.Framer && Framer.CurrentContext && typeof Framer.CurrentContext.emit === "function") {
+			Framer.CurrentContext.emit("loaded:project")
+		}
+		</script>
+	</body>
+</html>
