@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 44.1 (41455) - http://www.bohemiancoding.com/sketch -->
+    <title>btnAddFace</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Faces" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="1440-/-shared-nonCanon-infoOpen" transform="translate(-1278.000000, -232.000000)">
+            <g id="Panel" transform="translate(1086.000000, 0.000000)">
+                <g id="People" transform="translate(24.000000, 232.000000)">
+                    <g id="btnAddFace" transform="translate(168.000000, 0.000000)">
+                        <rect id="add" fill="#F3F4FA" x="0" y="0" width="48" height="48" rx="24"></rect>
+                        <path d="M30.880777,24.75 C31.360672,24.75 31.75,24.3582492 31.75,23.875 C31.75,23.3883817 31.3608356,23 30.880777,23 L24.75,23 L24.75,16.869223 C24.75,16.389328 24.3582492,16 23.875,16 C23.3883817,16 23,16.3891644 23,16.869223 L23,23 L16.869223,23 C16.389328,23 16,23.3917508 16,23.875 C16,24.3616183 16.3891644,24.75 16.869223,24.75 L23,24.75 L23,30.880777 C23,31.360672 23.3917508,31.75 23.875,31.75 C24.3616183,31.75 24.75,31.3608356 24.75,30.880777 L24.75,24.75 L30.880777,24.75 Z" id="Combined-Shape" fill="#B7BED0"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

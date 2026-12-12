@@ -1,0 +1,56 @@
+/* Gotham SSm is commercial; Montserrat (SIL OFL, see Montserrat-LICENSE.txt) stands in for visitors. */
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 300;
+  src: local('Gotham SSm Light'), local('GothamSSm-Light'), url(montserrat-latin-300-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'GothamSSm-Light';
+  font-style: normal;
+  src: local('GothamSSm-Light'), url(montserrat-latin-300-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Gotham SSm Book'), local('GothamSSm-Book'), url(montserrat-latin-400-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'GothamSSm-Book';
+  font-style: normal;
+  src: local('GothamSSm-Book'), url(montserrat-latin-400-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Gotham SSm Medium'), local('GothamSSm-Medium'), url(montserrat-latin-500-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'GothamSSm-Medium';
+  font-style: normal;
+  src: local('GothamSSm-Medium'), url(montserrat-latin-500-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Gotham SSm Bold'), local('GothamSSm-Bold'), url(montserrat-latin-700-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'GothamSSm-Bold';
+  font-style: normal;
+  src: local('GothamSSm-Bold'), url(montserrat-latin-700-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 900;
+  src: local('Gotham SSm Black'), local('GothamSSm-Black'), url(montserrat-latin-900-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'GothamSSm-Black';
+  font-style: normal;
+  src: local('GothamSSm-Black'), url(montserrat-latin-900-normal.woff2) format('woff2');
+}

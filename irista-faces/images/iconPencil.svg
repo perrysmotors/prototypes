@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 44.1 (41455) - http://www.bohemiancoding.com/sketch -->
+    <title>iconPencil</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M17.4819719,9.15830916 L14.6535448,6.32988203 L15.7516528,5.231774 C16.0620676,4.9213592 16.5647125,4.92072232 16.8860829,5.24209272 L18.5697612,6.92577098 C18.8858749,7.24188465 18.882735,7.757546 18.5800799,8.06020112 L17.4819719,9.15830916 Z M8.07437731,18.5659037 L5.24595018,15.7374766 L14.1001568,6.88326995 L16.928584,9.71169707 L8.07437731,18.5659037 Z M5,18.8118539 L5.24595018,15.7374766 L8.07437731,18.5659037 L5,18.8118539 Z" id="pencil" fill="currentColor"></path>
+    </g>
+</svg>
