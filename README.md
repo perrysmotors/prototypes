@@ -5,6 +5,8 @@ Interactive prototypes by Giles Perry, hosted with GitHub Pages. Each folder is 
 | Prototype | Folder | Made with |
 | --- | --- | --- |
 | Suzy Snooze (2016) – drag Suzy's hat to start and stop her Sleep Cycle | [`suzy/`](suzy/) | Framer Classic |
+| Irista Album Grid (2018) – photo album grid with hover, select, detail view and drag to reorder | [`irista-album-grid/`](irista-album-grid/) | Framer Classic |
+| Irista Faces (2017) – naming faces and editing tags in the Irista photo viewer | [irista-faces/](irista-faces/) | Framer Classic |
 
 ## Adding a prototype
 
