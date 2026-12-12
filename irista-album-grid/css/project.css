@@ -1,0 +1,52 @@
+/* The prototype was designed in Gotham SSm, a commercial typeface that cannot be redistributed in a
+ public repository. A locally installed Gotham is used if present; otherwise Montserrat (SIL Open Font
+ License, see montserrat-LICENSE.txt) stands in. */
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 300;
+  src: local('Gotham SSm Light'), local('GothamSSm-Light'), url(montserrat-300.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Gotham SSm Book'), local('GothamSSm-Book'), url(montserrat-400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Gotham SSm Medium'), local('GothamSSm-Medium'), url(montserrat-500.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Gotham SSm Bold'), local('GothamSSm-Bold'), url(montserrat-700.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Gotham SSm';
+  font-style: normal;
+  font-weight: 900;
+  src: local('Gotham SSm Black'), local('GothamSSm-Black'), url(montserrat-900.woff2) format('woff2');
+}
+/* Text drawn in Framer's Design tab asks for these font names directly */
+@font-face {
+  font-family: 'GothamSSm-Book';
+  font-style: normal;
+  font-weight: 100 900;
+  src: local('Gotham SSm Book'), local('GothamSSm-Book'), url(montserrat-400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'GothamSSm-Bold';
+  font-style: normal;
+  font-weight: 100 900;
+  src: local('Gotham SSm Bold'), local('GothamSSm-Bold'), url(montserrat-700.woff2) format('woff2');
+}
+
+input, textarea {
+  font-family: 'Gotham SSm' !important;
+  caret-color: #FF4B44;
+}
+div[name='inputText'] ~ input { font-weight: 400 !important; }
