@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "Gotham SSm";
+  font-style: normal;
+  font-weight: 300;
+  src: local("Gotham SSm Book"), local("GothamSSm-Book"),
+    url(gotham-book-webfont.woff) format("woff");
+}
+@font-face {
+  font-family: "Gotham SSm";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Gotham SSm Book"), local("GothamSSm-Book"),
+    url(gotham-book-webfont.woff) format("woff");
+}
+@font-face {
+  font-family: "Gotham SSm";
+  font-style: normal;
+  font-weight: 500;
+  src: local("Gotham SSm Medium"), local("GothamSSm-Medium"),
+    url(gotham-medium-webfont.woff) format("woff");
+}
+@font-face {
+  font-family: "Gotham SSm";
+  font-style: bold;
+  font-weight: 700;
+  src: local("Gotham SSm Bold"), local("GothamSSm-Bold"),
+    url(gotham-bold-webfont.woff) format("woff");
+}
