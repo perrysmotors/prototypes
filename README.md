@@ -9,6 +9,7 @@ Interactive prototypes by Giles Perry, hosted with GitHub Pages. Each folder is 
 | Irista Faces (2017) – naming faces and editing tags in the Irista photo viewer | [irista-faces/](irista-faces/) | Framer Classic |
 | Physics (2017) – 200 particles drawn to the centre, pushed away by a draggable repeller | [physics/](physics/) | Framer Classic |
 | Detail View (2017) – iOS photo detail view: swipe between photos, pull up an info panel, tap or pinch to view | [detail-view/](detail-view/) | Framer Classic |
+| Irista Timeline (2017) – Responsive photo timeline grid with selection mode and full-screen photo viewer | [irista-timeline/](irista-timeline/) | Framer Classic |
 
 ## Adding a prototype
 
