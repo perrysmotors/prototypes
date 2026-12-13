@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 44.1 (41455) - http://www.bohemiancoding.com/sketch -->
+    <title>btnBack</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Faces" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="nav" transform="translate(-24.000000, -12.000000)">
+            <g id="Group" transform="translate(24.000000, 12.000000)">
+                <g id="icon-/-nav-/-back-/-white">
+                    <polygon id="bounds" points="0 32 32 32 32 0 0 0"></polygon>
+                    <path d="M26.5465,15.5107187 L6.67125,15.5107187 L15.10925,7.28696868 C15.406,6.99796868 15.412,6.52321868 15.123,6.22646868 C14.834,5.92996868 14.359,5.92371868 14.0625,6.21296868 L4.22675,15.7984687 C4.08175,15.9397187 4,16.1334687 4,16.3357187 C4,16.5377187 4.08175,16.7317187 4.22675,16.8727187 L14.0625,26.4584687 C14.20825,26.6004687 14.39725,26.6714687 14.586,26.6714687 C14.781,26.6714687 14.976,26.5957187 15.123,26.4447187 C15.412,26.1482187 15.406,25.6732187 15.10925,25.3842187 L6.6455,17.1357187 L26.5465,17.1357187 C26.99525,17.1357187 27.359,16.7719687 27.359,16.3232187 C27.359,15.8744687 26.99525,15.5107187 26.5465,15.5107187" id="Fill-2" fill="#FFFFFF" fill-rule="evenodd"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="40px" viewBox="0 0 32 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 44.1 (41455) - http://www.bohemiancoding.com/sketch -->
+    <title>btnRemove</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M0,0 L27.9957423,0 C30.2072328,0 32,1.79642476 32,4.00002553 L32,35.9999745 C32,38.2091276 30.2109725,40 27.9957423,40 L0,40 L0,0 Z" id="path-1"></path>
+    </defs>
+    <g id="Tags" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="1440-/-tag-details---edit-tags" transform="translate(-1384.000000, -276.000000)">
+            <g id="Edit-Copy" transform="translate(1086.000000, 0.000000)">
+                <g id="Manual-Copy" transform="translate(24.000000, 248.000000)">
+                    <g id="Edit-holiday-Copy" transform="translate(0.000000, 28.000000)">
+                        <g id="btnRemove" transform="translate(274.000000, 0.000000)">
+                            <g id="Rectangle">
+                                <use fill="#FCFDFF" fill-rule="evenodd" xlink:href="#path-1"></use>
+                                <path stroke="#D4D9E8" stroke-width="1" d="M0.5,0.5 L0.5,39.5 L27.9957423,39.5 C29.9335846,39.5 31.5,37.9342301 31.5,35.9999745 L31.5,4.00002553 C31.5,2.07066061 29.9291837,0.5 27.9957423,0.5 L0.5,0.5 Z"></path>
+                            </g>
+                            <g id="icon/sx/close/steel" transform="translate(8.000000, 12.000000)">
+                                <g id="x---header" transform="translate(1.000000, 1.000000)">
+                                    <rect id="Bounds" x="0" y="0" width="14" height="14"></rect>
+                                    <path d="M12.5718899,2.66422503 C12.9112269,2.32488805 12.9095137,1.7725819 12.5678049,1.43087314 C12.2237139,1.08678206 11.6739057,1.08733548 11.3344531,1.42678817 L6.99933904,5.76190218 L2.66422503,1.42678817 C2.32488805,1.08745118 1.7725819,1.08916439 1.43087314,1.43087314 C1.08678206,1.77496423 1.08733548,2.32477235 1.42678817,2.66422503 L5.76190218,6.99933904 L1.42678817,11.3344531 C1.08745118,11.67379 1.08916439,12.2260962 1.43087314,12.5678049 C1.77496423,12.911896 2.32477235,12.9113426 2.66422503,12.5718899 L6.99933904,8.23677591 L11.3344531,12.5718899 C11.67379,12.9112269 12.2260962,12.9095137 12.5678049,12.5678049 C12.911896,12.2237139 12.9113426,11.6739057 12.5718899,11.3344531 L8.23677591,6.99933904 L12.5718899,2.66422503 Z" id="Combined-Shape" fill="#B7BED0"></path>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
