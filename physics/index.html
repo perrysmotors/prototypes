@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Physics</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+		<meta name="format-detection" content="telephone=no">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+		<link rel="apple-touch-icon" href="framer/images/icon-120.png" sizes="120x120">
+		<link rel="apple-touch-icon" href="framer/images/icon-152.png" sizes="152x152">
+		<link rel="apple-touch-icon" href="framer/images/icon-180.png" sizes="180x180">
+		<link rel="apple-touch-icon" href="framer/images/icon-192.png" sizes="192x192">
+		<link rel="apple-touch-icon" href="framer/images/icon-76.png" sizes="76x76">
+		<link rel="stylesheet" type="text/css" href="framer/style.css">
+		<style>
+		/* The bezel is not shown, so hide the black backing Framer draws behind a computer screen */
+		[name="screenBackground"] { display: none !important }
+		</style>
+	</head>
+	<body>
+		<!-- Framer Classic runtime (framer.js) + the prototype, precompiled from app.coffee to app.js.
+		     A plain static site: no Framer Cloud, in-browser compiler or server-side code. -->
+		<script>
+		// Keep Framer on mouse and touch events: its pointer-event path breaks
+		// drags that the prototype starts itself.
+		var FRAMER_POINTER_SHIM = function() {}
+		if (window.onpointerdown === null) { window.onpointerdown = FRAMER_POINTER_SHIM }
+		</script>
+		<script src="framer/framer.js"></script>
+		<script>if (window.onpointerdown === FRAMER_POINTER_SHIM) { window.onpointerdown = null }</script>
+		<script>
+		// Standalone-hosting patches (Framer Cloud used to wrap the prototype in its own viewer):
+		// 1. never fetch the device bezel image or the preloader logo from Framer's servers;
+		// 2. on phones, scale a fixed-size device screen to fit instead of assuming the original device.
+		// Prototypes whose device type is "fullscreen" are left to lay themselves out.
+		[window.DeviceComponent, window.Framer && Framer.DeviceView, window.Framer && Framer.DeviceComponent].forEach(function(C) {
+			if (!C || !C.prototype) { return }
+			C.prototype._deviceImageUrl = function() { return null }
+			C.prototype._shouldRenderFullScreen = function() { return !this._device || this.deviceType === "fullscreen" }
+		})
+		</script>
+		<script src="framer/framer.generated.js"></script>
+		<script>
+		// Sizing. Standalone page: device screen centred with a margin on desktop, full-bleed on phones.
+		// Embedded in an iframe (e.g. Framer's Embed component): fills the frame edge to edge, and
+		// any leftover space is transparent so the host page shows through.
+		var PROTOTYPE_EMBEDDED = (function() { try { return window.self !== window.top } catch (e) { return true } })()
+		var PROTOTYPE_FIXED = !!(window.Framer && Framer.Device && Framer.Device.deviceType !== "fullscreen" && Framer.Device.screen)
+		;(function() {
+			if (!PROTOTYPE_FIXED) { return }
+			function fit() {
+				var W = Framer.Device.screen.width, H = Framer.Device.screen.height
+				if (!W || !H) { return }
+				var full = PROTOTYPE_EMBEDDED || Utils.isMobile()
+				var pad = full ? 0 : 32
+				var scale = Math.min((window.innerWidth - pad * 2) / W, (window.innerHeight - pad * 2) / H)
+				if (!full) { scale = Math.min(scale, 1) }
+				if (scale > 0) { Framer.Device.deviceScale = scale }
+			}
+			fit()
+			window.addEventListener("resize", fit)
+			window.addEventListener("orientationchange", fit)
+		})()
+		</script>
+		<script src="framer/framer.modules.js"></script>
+		<script src="app.js"></script>
+		<script>
+		if (PROTOTYPE_EMBEDDED && PROTOTYPE_FIXED) {
+			Canvas.backgroundColor = "transparent"
+			if (Framer.Device.background) { Framer.Device.background.backgroundColor = "transparent" }
+			var css = document.createElement("style")
+			css.textContent = "html, body, #FramerContextRoot-Default { background: transparent !important }"
+			document.head.appendChild(css)
+		}
+		if (window.Framer && Framer.CurrentContext && typeof Framer.CurrentContext.emit === "function") {
+			Framer.CurrentContext.emit("loaded:project")
+		}
+		</script>
+	</body>
+</html>
