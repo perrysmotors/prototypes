@@ -1959,6 +1959,13 @@ module.exports = __WEBPACK_EXTERNAL_MODULE_react__;
         const $build_index_js = document.querySelector("#build_index_js")
         const script = $build_index_js ? $build_index_js.textContent.trim() : ""
         
+        // Standalone-hosting patch: drop the iPhone XS device descriptor (the device type is "Canvas"
+        // and the bezel is off, so it isn't shown). When it is present, Framer's preview code overwrites
+        // the screen's size with window size ÷ pixel ratio on every render, so after a window or iframe
+        // resize the prototype is fitted against the wrong size and comes out scaled wrongly and cropped.
+        // Without it, the 375×812 screen is simply re-fitted to the window on each resize.
+        if (data.metadata && data.metadata.settings) { delete data.metadata.settings.deviceDescriptor }
+
         // need react to have rendered, before we can do setPreviewData
         setTimeout(() => {
             if (script.length > 0) {
